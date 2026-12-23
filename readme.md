@@ -1,56 +1,53 @@
 # Donghan Kim
 
-**Systems-oriented Software Engineering Student @ 42 Paris | ML & Distributed Infrastructure**
+**Software Engineer | Backend, Systems & Infrastructure**
 
-## About
+I am a student at 42 Paris. My background is systems programming in C and C++98 and backend engineering in Go and
+TypeScript, with hands-on work in Linux, networking, containers, Kubernetes and observability.
+I am looking for backend software engineering internships and junior positions.
 
-I am a software engineering student at 42 Paris with a systems-oriented foundation in low-level programming, networking, and backend fundamentals. I am developing deeper capability in machine learning, infrastructure, and distributed systems, with a long-term interest in the systems that build, operate, and scale intelligent applications: **Distributed & AI Systems**.
+[Portfolio](https://www.donghank.website/) · [LinkedIn](https://www.linkedin.com/in/donghan-kim01)
 
-## Foundation — 42 Paris
+## Selected projects
 
-The [42 Paris Common Core](https://github.com/Donghan5/42_Course) is the engineering base for my later work. Through C/C++ and Unix/Linux projects, I built practical foundations in memory management, processes, concurrency, networking, algorithms, low-level programming, and HTTP/backend concepts.
+| Project | What it implements |
+|---|---|
+| [ft_lgtm](https://github.com/Donghan5/ft_lgtm) | Code playground: C, Rust, Go and AssemblyScript compiled to WebAssembly and run in a WASI sandbox, results published to IPFS, traced with OpenTelemetry into the LGTM stack on K3s. Two-person project: I was responsible for the architecture, backend, frontend flow, observability and deployment. Mandatory and bonus parts are complete and awaiting evaluation. |
+| [webserv](https://github.com/Donghan5/webserv) | C++98 HTTP server on an `epoll` event loop with Nginx-style configuration and CGI. Team project; my focus was backend engineering. |
+| [ft_transcendence](https://github.com/Donghan5/ft_transcendence) | Multiplayer Pong web application: Fastify and WebSocket backend with a server-side game loop, tournaments, chat, OAuth and JWT, SQLite, Nginx. |
+| [malloc](https://github.com/Donghan5/malloc) | `malloc`, `free` and `realloc` over `mmap` as a shared library: size classes, block splitting and coalescing, thread safety. |
+| [badass](https://github.com/Donghan5/badass) | VXLAN and BGP EVPN labs with FRRouting in GNS3: spine and leaves, OSPF underlay, route reflector. |
+| [total-perspective-vortex](https://github.com/Donghan5/total-perspective-vortex) | EEG motor-task classification with a hand-written CSP transform and LDA, evaluated on held-out runs. |
 
-Projects such as `minishell`, `philosophers`, `webserv`, `inception`, and `ft_transcendence` provided the systems context behind the ML and infrastructure work below.
+## Other work
 
-```text
-42 Paris Common Core
-└── Systems / computer-science foundation
-    ├── ML / AI: ft_linear_regression → multilayer_perceptron → total-perspective-vortex
-    └── Systems / infrastructure: systems projects → networking & containers → inception-of-things
+**Systems**
+- [nm](https://github.com/Donghan5/nm): ELF32/ELF64 symbol table reader with bounds checking
+- [lem-ipc](https://github.com/Donghan5/lem-ipc): multi-process game over System V shared memory, semaphores and message queues
+- [libasm](https://github.com/Donghan5/libasm): libc functions in x86-64 assembly
+- [minishell](https://github.com/Donghan5/minishell): shell with pipelines, redirections and built-ins (team project)
 
-                         developing toward Distributed & AI Systems
-```
+**Infrastructure**
+- [inception-of-things](https://github.com/Donghan5/inception-of-things): K3s with Vagrant, K3d and Argo CD GitOps
+- [cloud-1](https://github.com/Donghan5/cloud-1): Ansible deployment of a Docker Compose stack with Prometheus and Grafana
 
-## Featured Projects
+**Machine learning**
+- [multilayer_perceptron](https://github.com/Donghan5/multilayer_perceptron): neural network and optimizers written with NumPy
 
-### [total-perspective-vortex](https://github.com/Donghan5/total-perspective-vortex) — EEG motor-task classification
+## Technical background
 
-An end-to-end, subject-specific EEG motor-task classification pipeline built on the PhysioNet EEG Motor Movement/Imagery dataset. It filters recordings, extracts event epochs, uses CSP features with LDA classification, and evaluates on disjoint held-out runs to avoid train/test contamination. The CLI also replays epochs one by one and measures inference latency. This is my strongest applied ML project: a step from implementing algorithms toward evaluating an ML pipeline on real signal data.
+- **Languages:** C, C++98, Go, TypeScript, Python
+- **Systems:** Linux, processes and IPC, sockets, memory allocation, x86-64 assembly
+- **Backend:** HTTP, WebSocket, Fastify, SQLite
+- **Infrastructure:** Docker, Kubernetes (K3s, K3d), Argo CD, Ansible, Vagrant
+- **Observability:** OpenTelemetry, Grafana, Loki, Tempo, Mimir, Prometheus
 
-### [multilayer_perceptron](https://github.com/Donghan5/multilayer_perceptron) — neural networks from scratch
+## Current interests
 
-A NumPy-only multilayer perceptron for breast-tumor classification. It implements forward and backpropagation, ReLU/sigmoid activations, softmax with cross-entropy, He/Xavier initialization, and SGD or Adam optimization. Mini-batch training, train/validation separation, early stopping, inference, and `.npz` model serialization make the training lifecycle explicit. It extends my ML foundations from basic optimization to how neural networks are trained.
+Distributed systems and observability, with a long-term interest in Physical AI and robotics.
 
-### [inception-of-things](https://github.com/Donghan5/inception-of-things) — Kubernetes and GitOps practice
+## Notes and learning resources
 
-A hands-on infrastructure project that builds local Kubernetes environments with Vagrant and K3s, including server and worker nodes. It deploys applications through Kubernetes Deployments, Services, and Ingress; a further stage uses k3d and Argo CD to synchronize manifests from Git with automated sync, pruning, and self-healing. This demonstrates practical experience with the orchestration layer commonly used to operate distributed applications—not a claim of distributed-systems expertise by Kubernetes usage alone.
-
-### [ft_linear_regression](https://github.com/Donghan5/ft_linear_regression) — ML optimization fundamentals
-
-A linear-regression implementation built without high-level ML libraries. It implements prediction, mean-squared-error calculation, gradient descent, parameter updates, and model-parameter persistence. This project marks the beginning of my bottom-up approach to ML: understanding optimization mechanics before relying on higher-level frameworks.
-
-## Other Systems Work
-
-- [webserv](https://github.com/Donghan5/webserv) — C++98 HTTP/1.1 server work using sockets, `epoll`, non-blocking I/O, CGI, and process management.
-- [inception](https://github.com/Donghan5/inception) — containerized system-administration work with Docker Compose, Nginx, WordPress, and MariaDB.
-- [ft_transcendence](https://github.com/Donghan5/ft_transcendence) — real-time web application with a Fastify/WebSocket backend, Nginx gateway, Docker Compose, and optional observability services.
-
-## Current Focus
-
-I am continuing to develop in distributed systems, ML systems, system design, and infrastructure for AI workloads. My direction is to connect model understanding with the infrastructure, deployment, reliability, and operational concerns of intelligent applications.
-
-## Core Technologies
-
-**Used in projects:** C, C++, Python, TypeScript, Shell, Unix/Linux, NumPy, scikit-learn, Docker, Docker Compose, Vagrant, K3s/Kubernetes, k3d, Argo CD, HTTP, WebSockets.
-
-**Exploring:** distributed-systems design, ML systems, AI-workload infrastructure, and scalable system architecture.
+- [day-infra-review](https://github.com/Donghan5/day-infra-review): networking and Kubernetes notes (Korean)
+- [day-ml-review](https://github.com/Donghan5/day-ml-review): machine learning fundamentals notes (Korean)
+- [42_Course](https://github.com/Donghan5/42_Course): 42 curriculum index and evaluation history
